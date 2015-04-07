@@ -1,0 +1,29 @@
+==========================================
+Soapy SDR plugins for UHD devices
+==========================================
+
+The Soapy UHD project provides a plugin module to use UHD devices within the SoapySDR API and software that supports SoapySDR. In addition, the project provides a UHD module to use any SoapySDR device within the UHD API and UHD supported software.
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* UHD - https://github.com/EttusResearch/uhd/wiki
+* Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Building Soapy UHD
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The CMake build system will locate boost, UHD, and SoapySDR development files on your system.
+Plugin modules will be built and installed into UHD and SoapySDR modules directories.
+
+::
+
+    git clone https://github.com/pothosware/SoapyUHD.git
+    cd SoapyUHD
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
