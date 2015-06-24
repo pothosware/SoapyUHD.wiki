@@ -2,7 +2,17 @@
 Soapy SDR plugins for UHD devices
 ==========================================
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
+
 The Soapy UHD project provides a plugin module to use UHD devices within the SoapySDR API and software that supports SoapySDR. In addition, the project provides a UHD module to use any SoapySDR device within the UHD API and UHD supported software.
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Installers
+^^^^^^^^^^^^^^^^^^^^^^^
+
+Pre-built installers for various systems are available through the Pothos SDR environment:
+
+* https://github.com/pothosware/pothos/wiki/Downloads
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Dependencies
