@@ -10,7 +10,7 @@ The Soapy UHD project provides a plugin module to use UHD devices within the Soa
 Installers
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-Pre-built installers for various systems are available through the Pothos SDR environment:
+Pre-built installers for various systems are available through the Pothos SDR environment.
 
 * https://github.com/pothosware/pothos/wiki/Downloads
 
