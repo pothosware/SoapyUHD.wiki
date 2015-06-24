@@ -18,7 +18,7 @@ Pre-built installers for various systems are available through the Pothos SDR en
 Dependencies
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-* UHD - https://github.com/EttusResearch/uhd/wiki
+* Install UHD - https://github.com/EttusResearch/uhd/wiki
 * Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
 
 ^^^^^^^^^^^^^^^^^^^^^^^
