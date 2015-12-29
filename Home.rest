@@ -185,6 +185,7 @@ This feature also allows USRP owners to user their devices remotely through the 
 
 .. _`Soapy Remote`: https://github.com/pothosware/SoapyRemote/wiki
 
+In this example, lets find the RTL dongle using uhd_find_devices:
 ::
 
     uhd_find_devices 
