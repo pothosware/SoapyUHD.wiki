@@ -176,3 +176,42 @@ In this example, lets use the --probe option to print information about the USRP
       Filter bandwidths: [0.2, 56] MHz
       Sensors: lo_locked
 
+^^^^^^^^^^^^^^^^^^^^^^^
+Soapy Devices in UHD
+^^^^^^^^^^^^^^^^^^^^^^^
+
+On the other hand, the UHD utilities and API can be used for Soapy SDR supported devices.
+This feature also allows USRP owners to user their devices remotely through the UHD API using `Soapy Remote`_.
+
+.. _`Soapy Remote`: https://github.com/pothosware/SoapyRemote/wiki
+
+::
+
+    uhd_find_devices 
+    linux; GNU C++ version 4.8.4; Boost_105400; UHD_003.009.001-0-unknown
+
+    Detached kernel driver
+    Found Rafael Micro R820T tuner
+    Reattached kernel driver
+    --------------------------------------------------
+    -- UHD Device 0
+    --------------------------------------------------
+    Device Address:
+        available: Yes
+        driver: rtlsdr
+        label: Generic RTL2832U OEM :: 00000001
+        manufacturer: Realtek
+        product: RTL2838UHIDIR
+        rtl: 0
+        serial: 00000001
+        tuner: Rafael Micro R820T
+        type: soapy
+
+**Having trouble?**
+If SoapySDRUtil can find your device and UHD cannot, try these two fixes:
+
+* Make sure that UHD came from the open-source code-base.
+  Closed source binaries may not support module loading.
+* Set the UHD_MODULE_PATH environment variable to the directory where libsoapySupport.so was installed.
+  
+  * Example: ``export UHD_MODULE_PATH=/opt/lib/uhd/modules``
