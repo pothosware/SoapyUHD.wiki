@@ -15,7 +15,7 @@ Installers
 
 Pre-built installers for various systems are available through the Pothos SDR environment.
 
-* https://github.com/pothosware/pothos/wiki/Downloads
+* https://github.com/pothosware/PothosCore/wiki/Downloads
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Dependencies
